@@ -3,7 +3,7 @@ click==8.1.7
 contourpy==1.2.1
 cycler==0.12.1
 dnspython==2.6.1
-fonttools==4.53.1
+fonttools==4.61.0
 importlib_metadata==8.2.0
 inputs==0.5
 kiwisolver==1.4.5
